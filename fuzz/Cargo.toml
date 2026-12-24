@@ -1,0 +1,90 @@
+[package]
+name = "eqn-fuzz"
+version = "0.0.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "cargo-fuzz targets for eqn-svg and figure-base, one per public entry point"
+publish = false
+
+# Outside the repository's workspace: its own, with no other members.
+[workspace]
+members = []
+
+[package.metadata]
+cargo-fuzz = true
+
+[lib]
+name = "eqn_fuzz"
+path = "src/lib.rs"
+
+[dependencies]
+libfuzzer-sys = "0.4.13"
+arbitrary = "1.4"
+eqn-svg = { path = "../eqn-svg" }
+figure-base = { path = "../figure-base" }
+
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "eqn_pipeline"
+path = "fuzz_targets/eqn_pipeline.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "eqn_limits"
+path = "fuzz_targets/eqn_limits.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "eqn_defs"
+path = "fuzz_targets/eqn_defs.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "eqn_highlight"
+path = "fuzz_targets/eqn_highlight.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "eqn_lex"
+path = "fuzz_targets/eqn_lex.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "eqn_terminal"
+path = "fuzz_targets/eqn_terminal.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "figure_svg"
+path = "fuzz_targets/figure_svg.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "figure_text"
+path = "fuzz_targets/figure_text.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "figure_format"
+path = "fuzz_targets/figure_format.rs"
+test = false
+doc = false
+bench = false

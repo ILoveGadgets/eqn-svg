@@ -1,0 +1,10 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc a8b6bdf7c5338c0c6818c88040e4ae21b0377b75137a167da9bc06bdd593f343 # shrinks to case = DefsCase { package: "", document: "", source: "sum cases((a, a), (a)) \"and\" del (a, −2) < Ω ∘ mass; cot (del) = α/v‴ script D \"-part\"", expect: None }, display = true
+cc 6fa4eb13d7e9b31fa5c91553472d9fc40497b2986891243c2f80d026ad624e9b # shrinks to source = "sin (pile(sin [del (a)_star^1] csc (r′ \"and\" sin sqrt Sigma; cases((Delta, i), (∂))), epsilon''^(cot cases((1, 2), (2)) (F)/(q))_3.5 Ω) right }) mark > (+-ln^2 dot (tilde q bar m) oint_0 ‖r‖)", limits = Limits { max_tokens: 4294967295, max_depth: 41, max_steps: 2, max_items: 4294967295, max_output_bytes: 1, max_input_bytes: 4294967295 }, display = true
+cc 4c19fc44613abaf077c320d5093cb72806dca4d445d147e349362e3527c27cd6 # shrinks to source = "hat (a \"and\" hat (D (xy) oint^t_b ‖bold x‖))/(pile(D vec Ω_(alpha)^12 \"H\" del_n E' in (0)/(m), exp left [ ∇ = +r right ) (F : ∇)^star_3.5) right }) \"-part\" twopi, bar tilde bar mu//(pile(abs(D) \"-part\" det^2 H(Sigma, i); ln [Gamma, xy]), +sqrt(Sigma ≠ 0.25)^n_\"-part\"/sqrt(\"H\" × L)_b^a) col(left [ twopi ≠ 3.5 right ), script D vec i^v_star)\n\n+- abs(script D left [ y'^(y)_0.25 left { twopi right ) \"and\" (bold D Ω″_1)/(∂ (L)^(p)_(c)))\n- (-D_L^c cases((cdots, i), (bold 1))) − ∂ sqrt((+-E))_x^(nabla = twopi) F(sin(\"such that\"), tau)/abs(\"such that\")\n\nprop ([0, c], ±3.5 → +-1)/abs((bold C)/(b)) < p_n^0.25", display = true
+cc d19d28ed0508feb48107e5a9d5f14a05f52e8d5b5a5cf0be6da1a92da5810d01 # shrinks to source = "sin a_(a = a sum {b, x}(s)) != (-beta//half(bold D (pile(epsilon, Gamma) right }) \"-part\" script D vec (xy))) mark prop log(sec^2 dot phi [xy]) \"H\" (‖r‖ row(\"H\", twopi)) in F(twopi) (Sigma)_n^\"such that\" -> Ω * (+((+-Delta))/(pi mapsto c)).", display = false

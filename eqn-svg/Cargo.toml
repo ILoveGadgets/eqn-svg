@@ -1,0 +1,19 @@
+[package]
+name = "eqn-svg"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+license = "Apache-2.0"
+description = "Mathematical notation to SVG, MathML, LaTeX and Unicode text, with hostile-input limits"
+readme = "README.md"
+repository = "https://github.com/ILoveGadgets/eqn-svg"
+keywords = ["math", "svg", "mathml", "latex", "no-std"]
+categories = ["mathematics", "visualization", "no-std"]
+publish = false
+
+[dependencies]
+figure-base = { path = "../figure-base" }
+
+[dev-dependencies]
+proptest = "1.11"
+sha2 = "0.10.9"

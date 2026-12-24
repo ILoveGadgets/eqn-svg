@@ -1,0 +1,12 @@
+[package]
+name = "fontcmp"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+license = "Apache-2.0"
+publish = false
+description = "Lays out an expression with a candidate font's metrics, for the font choice"
+
+[dependencies]
+eqn-svg = { path = "../../eqn-svg" }
+figure-base = { path = "../../figure-base" }

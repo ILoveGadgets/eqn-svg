@@ -1,0 +1,32 @@
+eqn-svg and figure-base
+Copyright 2026 Mark Botfield
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The following is not ours, or is derived from others' work, and keeps its own
+terms.
+
+1. figure-base/src/math/ is ported from the Rust libm crate (rust-lang/libm
+   0.2.16), which derives from musl and from FreeBSD's msun (fdlibm). It is under
+   the MIT licence, with the notices of the musl authors and of Sun Microsystems.
+   The texts are in figure-base/LICENSE-libm, and each ported file keeps its own
+   origin line and notice.
+
+2. The font metrics in figure-base/src/metrics.rs, tools/fonts/candidates/ and
+   tools/fontcmp/src/ are measurements (advances, overhangs and ink extents) of
+   these fonts. No font file and no glyph outline is included.
+   - DejaVu: Copyright (c) 2003 Bitstream, Inc.; DejaVu changes are in the public
+     domain. Bitstream Vera terms.
+   - STIX Two: Copyright 2001-2021 The STIX Fonts Project Authors. SIL Open Font
+     License 1.1.
+   - Latin Modern: GUST e-foundry. GUST Font License.
+   docs/notes/font-choice.md quotes each licence.
+
+3. The tests and documents cite equations of "Structure and Interpretation of
+   Classical Mechanics", second edition, by Gerald Jay Sussman and Jack Wisdom
+   (c) 2014 Massachusetts Institute of Technology, CC BY-NC-SA 3.0 Unported, by
+   their numbers, and write some of them in this notation as examples. The
+   images under docs/notes/font-choice/ and docs/notes/font-spike/ show such
+   equations as this software draws them. The corpus made from the book's
+   chapter 5 is not in this repository: it is in sicm-eqn-corpus, under the
+   book's licence.

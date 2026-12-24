@@ -1,0 +1,127 @@
+{"id": "ambiguous-root", "source": "sqrt x_1", "expect": [{"code": "eqn.ambiguous-root", "origin": 0, "start": 6, "end": 7}]}
+{"id": "bad-args", "source": "f(a)", "defs": ["define f(x, y) { x y }"], "expect": [{"code": "eqn.bad-args", "origin": 0, "start": 0, "end": 1}]}
+{"id": "bad-char", "source": "a ~ b", "expect": [{"code": "eqn.bad-char", "origin": 0, "start": 2, "end": 3}]}
+{"id": "bad-def", "source": "x", "defs": ["define a0 { x }"], "expect": [{"code": "eqn.bad-def", "origin": 1, "start": 7, "end": 9}]}
+{"id": "bad-delimiter", "source": "left a", "expect": [{"code": "eqn.bad-delimiter", "origin": 0, "start": 0, "end": 4}]}
+{"id": "bad-font", "source": "bold xy", "expect": [{"code": "eqn.bad-font", "origin": 0, "start": 0, "end": 4}]}
+{"id": "bad-font-size", "source": "x", "font_size": 0, "expect": [{"code": "eqn.bad-font-size", "origin": 0, "start": 0, "end": 0}]}
+{"id": "bad-font-size-negative", "source": "x + y", "font_size": -16, "expect": [{"code": "eqn.bad-font-size", "origin": 0, "start": 0, "end": 0}]}
+{"id": "bad-frac", "source": "frac(a + b)", "expect": [{"code": "eqn.bad-frac", "origin": 0, "start": 0, "end": 4}]}
+{"id": "bad-mark", "source": "lineup + x", "expect": [{"code": "eqn.bad-mark", "origin": 0, "start": 0, "end": 6}]}
+{"id": "bad-mark-second-in-row", "source": "a mark = b mark = c", "style": "display", "expect": [{"code": "eqn.bad-mark", "origin": 0, "start": 11, "end": 15}]}
+{"id": "bad-mark-not-at-relation", "source": "x mark + y", "style": "display", "expect": [{"code": "eqn.bad-mark", "origin": 0, "start": 2, "end": 6}]}
+{"id": "lineup-before-sign-in-display", "source": "lineup + x", "style": "display", "expect": []}
+{"id": "bad-matrix-row", "source": "matrix(a, b)", "expect": [{"code": "eqn.bad-matrix-row", "origin": 0, "start": 0, "end": 6}]}
+{"id": "bad-script", "source": "x^-1", "expect": [{"code": "eqn.bad-script", "origin": 0, "start": 1, "end": 2}]}
+{"id": "def-cycle", "source": "x", "defs": ["define a { a }"], "expect": [{"code": "eqn.def-cycle", "origin": 1, "start": 7, "end": 8}]}
+{"id": "duplicate-def", "source": "x", "defs": ["define a { x }\ndefine a { y }"], "expect": [{"code": "eqn.duplicate-def", "origin": 1, "start": 22, "end": 23}, {"code": "eqn.duplicate-def", "origin": 1, "start": 7, "end": 8}]}
+{"id": "empty", "source": "", "expect": [{"code": "eqn.empty", "origin": 0, "start": 0, "end": 0}]}
+{"id": "empty-blank", "source": "  \n ", "expect": [{"code": "eqn.empty", "origin": 0, "start": 0, "end": 4}]}
+{"id": "mismatched-close", "source": "(a]", "expect": [{"code": "eqn.mismatched-close", "origin": 0, "start": 2, "end": 3}]}
+{"id": "missing-operand", "source": "a +", "expect": [{"code": "eqn.missing-operand", "origin": 0, "start": 3, "end": 3}]}
+{"id": "newline-in-text", "source": "\"a\nb\"", "expect": [{"code": "eqn.newline-in-text", "origin": 0, "start": 2, "end": 3}]}
+{"id": "prime-after-script", "source": "x_q'", "expect": [{"code": "eqn.prime-after-script", "origin": 0, "start": 3, "end": 4}]}
+{"id": "repeated-script", "source": "x^a^b", "expect": [{"code": "eqn.repeated-script", "origin": 0, "start": 3, "end": 4}]}
+{"id": "reserved-sequence", "source": "{: a", "expect": [{"code": "eqn.reserved-sequence", "origin": 0, "start": 0, "end": 2}]}
+{"id": "reserved-sequence-close", "source": "{a:}", "expect": [{"code": "eqn.reserved-sequence", "origin": 0, "start": 2, "end": 4}]}
+{"id": "reserved-sequence-both", "source": "{:}", "expect": [{"code": "eqn.reserved-sequence", "origin": 0, "start": 0, "end": 3}]}
+{"id": "reserved-sequence-in-text", "source": "a \"x{:y\" b", "expect": [{"code": "eqn.reserved-sequence", "origin": 0, "start": 2, "end": 8}]}
+{"id": "too-many-primes", "source": "x''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''", "expect": [{"code": "eqn.too-many-primes", "origin": 0, "start": 256, "end": 257}]}
+{"id": "unclosed-group", "source": "(a", "expect": [{"code": "eqn.unclosed-group", "origin": 0, "start": 0, "end": 1}]}
+{"id": "unclosed-norm", "source": "a ||x", "expect": [{"code": "eqn.unclosed-group", "origin": 0, "start": 2, "end": 4}]}
+{"id": "unclosed-norm-char", "source": "‖x", "expect": [{"code": "eqn.unclosed-group", "origin": 0, "start": 0, "end": 3}]}
+{"id": "unclosed-text", "source": "\"abc", "expect": [{"code": "eqn.unclosed-text", "origin": 0, "start": 0, "end": 4}]}
+{"id": "unexpected-token", "source": "a . b", "expect": [{"code": "eqn.unexpected-token", "origin": 0, "start": 2, "end": 3}]}
+{"id": "unmatched-close", "source": "a)", "expect": [{"code": "eqn.unmatched-close", "origin": 0, "start": 1, "end": 2}]}
+{"id": "limit-depth", "source": "((((a))))", "limits": {"max_depth": 3}, "expect": [{"code": "limit.depth", "origin": 0, "start": 3, "end": 4}]}
+{"id": "limit-input", "source": "xxxxx", "limits": {"max_input_bytes": 4}, "expect": [{"code": "limit.input", "origin": 0, "start": 4, "end": 5}]}
+{"id": "limit-input-char-boundary", "source": "αβ", "limits": {"max_input_bytes": 3}, "expect": [{"code": "limit.input", "origin": 0, "start": 2, "end": 4}]}
+{"id": "limit-input-defs", "source": "x", "defs": ["define a { x }"], "limits": {"max_input_bytes": 4}, "expect": [{"code": "limit.input", "origin": 1, "start": 4, "end": 14}]}
+{"id": "limit-items", "source": "a + b", "limits": {"max_items": 1}, "expect": [{"code": "limit.items", "origin": 0, "start": 0, "end": 0}]}
+{"id": "limit-output", "source": "x^2", "limits": {"max_output_bytes": 1}, "expect": [{"code": "limit.output", "origin": 0, "start": 0, "end": 3}]}
+{"id": "limit-tokens", "source": "a b c d", "limits": {"max_tokens": 2}, "expect": [{"code": "limit.tokens", "origin": 0, "start": 4, "end": 5}]}
+{"id": "bad-def-second-layer", "source": "x", "defs": ["define a { x }", "define b0 { y }"], "expect": [{"code": "eqn.bad-def", "origin": 2, "start": 7, "end": 9}]}
+{"id": "duplicate-def-across-layers", "source": "x", "defs": ["define a { x }", "define a { y }"], "expect": [{"code": "eqn.duplicate-def", "origin": 2, "start": 7, "end": 8}, {"code": "eqn.duplicate-def", "origin": 1, "start": 7, "end": 8}]}
+{"id": "unclosed-text-in-defs", "source": "x", "defs": ["define a { \"abc }"], "expect": [{"code": "eqn.unclosed-text", "origin": 1, "start": 11, "end": 17}]}
+{"id": "bad-char-in-defs", "source": "x", "defs": ["define a { x ~ y }"], "expect": [{"code": "eqn.bad-char", "origin": 1, "start": 13, "end": 14}]}
+{"id": "unclosed-body", "source": "x", "defs": ["define a { x"], "expect": [{"code": "eqn.unclosed-group", "origin": 1, "start": 9, "end": 10}]}
+{"id": "missing-operand-in-body", "source": "f(a)", "defs": ["define f(x) { x + }"], "expect": [{"code": "eqn.missing-operand", "origin": 1, "start": 17, "end": 17}]}
+{"id": "source-error-beside-defs", "source": "a)", "defs": ["define a { x }"], "expect": [{"code": "eqn.unmatched-close", "origin": 0, "start": 1, "end": 2}]}
+{"id": "unclosed-group-in-body", "source": "f(a)", "defs": ["define f(x) { (x }"], "expect": [{"code": "eqn.unclosed-group", "origin": 1, "start": 14, "end": 15}]}
+{"id": "bad-args-in-second-layer", "source": "h", "defs": ["define g(x) { x }", "define h { g(a, b) }"], "expect": [{"code": "eqn.bad-args", "origin": 2, "start": 11, "end": 12}]}
+{"id": "def-cycle-across-layers", "source": "a", "defs": ["define a { b }", "define b { a }"], "expect": [{"code": "eqn.def-cycle", "origin": 1, "start": 7, "end": 8}]}
+{"id": "bad-def-parameter-list", "source": "x", "defs": ["define f(x { x }"], "expect": [{"code": "eqn.bad-def", "origin": 1, "start": 11, "end": 12}]}
+{"id": "newline-in-text-in-defs", "source": "x", "defs": ["define a { x }\n\"ab\ncd\""], "expect": [{"code": "eqn.newline-in-text", "origin": 1, "start": 18, "end": 19}]}
+{"id": "duplicate-operator", "source": "D(a)", "defs": ["operator D", "operator D"], "expect": [{"code": "eqn.duplicate-def", "origin": 2, "start": 9, "end": 10}, {"code": "eqn.duplicate-def", "origin": 1, "start": 9, "end": 10}]}
+{"id": "limit-tokens-in-defs", "source": "x", "defs": ["define a { x }"], "limits": {"max_tokens": 2}, "expect": [{"code": "limit.tokens", "origin": 1, "start": 9, "end": 10}]}
+{"id": "limit-tokens-by-expansion", "source": "f(f(f(a)))", "defs": ["define f(x) { x x x x }"], "limits": {"max_tokens": 20}, "expect": [{"code": "limit.tokens", "origin": 0, "start": 0, "end": 1}]}
+{"id": "limit-depth-by-expansion", "source": "f(f(f(f(a))))", "defs": ["define f(x) { (x) }"], "limits": {"max_depth": 3}, "expect": [{"code": "limit.depth", "origin": 0, "start": 6, "end": 7}]}
+{"id": "max-tokens-zero", "source": "x", "limits": {"max_tokens": 0}, "expect": [{"code": "limit.tokens", "origin": 0, "start": 0, "end": 1}]}
+{"id": "max-depth-zero", "source": "x", "limits": {"max_depth": 0}, "expect": []}
+{"id": "max-depth-one", "source": "(x)", "limits": {"max_depth": 1}, "expect": []}
+{"id": "max-depth-zero-in-defs", "source": "x", "defs": ["define a { x"], "limits": {"max_depth": 0}, "expect": [{"code": "eqn.unclosed-group", "origin": 1, "start": 9, "end": 10}]}
+{"id": "max-output-bytes-zero", "source": "x", "limits": {"max_output_bytes": 0}, "expect": [{"code": "limit.output", "origin": 0, "start": 0, "end": 1}]}
+{"id": "max-input-bytes-zero", "source": "x", "limits": {"max_input_bytes": 0}, "expect": [{"code": "limit.input", "origin": 0, "start": 0, "end": 1}]}
+{"id": "max-items-zero", "source": "x", "limits": {"max_items": 0}, "expect": [{"code": "limit.items", "origin": 0, "start": 0, "end": 0}]}
+{"id": "every-limit-at-its-maximum", "source": "a b", "limits": {"max_tokens": 4294967295, "max_depth": 4294967295, "max_items": 4294967295, "max_output_bytes": 4294967295, "max_input_bytes": 4294967295, "max_steps": 18446744073709551615}, "expect": []}
+{"id": "partial-unclosed-text", "source": "\"abc", "expect": [{"code": "eqn.unclosed-text", "origin": 0, "start": 0, "end": 4}]}
+{"id": "partial-lone-paren", "source": "(", "expect": [{"code": "eqn.unclosed-group", "origin": 0, "start": 0, "end": 1}]}
+{"id": "partial-trailing-script", "source": "x_", "expect": [{"code": "eqn.missing-operand", "origin": 0, "start": 2, "end": 2}]}
+{"id": "partial-open-norm", "source": "||x", "expect": [{"code": "eqn.unclosed-group", "origin": 0, "start": 0, "end": 2}]}
+{"id": "partial-reserved", "source": "a {: b", "expect": [{"code": "eqn.reserved-sequence", "origin": 0, "start": 2, "end": 4}]}
+{"id": "partial-bad-char", "source": "x \u0007", "expect": [{"code": "eqn.bad-char", "origin": 0, "start": 2, "end": 3}]}
+{"id": "partial-empty", "source": "", "expect": [{"code": "eqn.empty", "origin": 0, "start": 0, "end": 0}]}
+{"id": "hostile-text-1", "source": "\"\\input{x}\"", "expect": []}
+{"id": "hostile-text-1-display", "source": "\"\\input{x}\"", "style": "display", "expect": []}
+{"id": "hostile-text-2", "source": "\"\\write18{rm}\"", "expect": []}
+{"id": "hostile-text-2-display", "source": "\"\\write18{rm}\"", "style": "display", "expect": []}
+{"id": "hostile-text-3", "source": "\"\\def\\x{}\"", "expect": []}
+{"id": "hostile-text-3-display", "source": "\"\\def\\x{}\"", "style": "display", "expect": []}
+{"id": "hostile-text-4", "source": "\"\\catcode`\\^=7\"", "expect": []}
+{"id": "hostile-text-4-display", "source": "\"\\catcode`\\^=7\"", "style": "display", "expect": []}
+{"id": "hostile-text-5", "source": "\"\\newcommand\"", "expect": []}
+{"id": "hostile-text-5-display", "source": "\"\\newcommand\"", "style": "display", "expect": []}
+{"id": "hostile-text-6", "source": "\"50% & #1\"", "expect": []}
+{"id": "hostile-text-6-display", "source": "\"50% & #1\"", "style": "display", "expect": []}
+{"id": "hostile-text-7", "source": "\"^^5c\"", "expect": []}
+{"id": "hostile-text-7-display", "source": "\"^^5c\"", "style": "display", "expect": []}
+{"id": "hostile-text-8", "source": "\"{\"", "expect": []}
+{"id": "hostile-text-8-display", "source": "\"{\"", "style": "display", "expect": []}
+{"id": "hostile-text-9", "source": "\"}\"", "expect": []}
+{"id": "hostile-text-9-display", "source": "\"}\"", "style": "display", "expect": []}
+{"id": "hostile-text-10", "source": "\"~\"", "expect": []}
+{"id": "hostile-text-10-display", "source": "\"~\"", "style": "display", "expect": []}
+{"id": "hostile-text-11", "source": "\"$x$_1\"", "expect": []}
+{"id": "hostile-text-11-display", "source": "\"$x$_1\"", "style": "display", "expect": []}
+{"id": "hostile-text-12", "source": "\"a\tb\"", "expect": []}
+{"id": "hostile-text-12-display", "source": "\"a\tb\"", "style": "display", "expect": []}
+{"id": "hostile-text-13", "source": "\"a\u0001\u007f\u009fb\"", "expect": []}
+{"id": "hostile-text-13-display", "source": "\"a\u0001\u007f\u009fb\"", "style": "display", "expect": []}
+{"id": "hostile-text-14", "source": "\"a\u009bb\"", "expect": []}
+{"id": "hostile-text-14-display", "source": "\"a\u009bb\"", "style": "display", "expect": []}
+{"id": "hostile-text-15", "source": "\"a < b > c | d\"", "expect": []}
+{"id": "hostile-text-15-display", "source": "\"a < b > c | d\"", "style": "display", "expect": []}
+{"id": "hostile-text-16", "source": "\"-- --- -\"", "expect": []}
+{"id": "hostile-text-16-display", "source": "\"-- --- -\"", "style": "display", "expect": []}
+{"id": "hostile-text-17", "source": "\"``q'' ?`h !`i\"", "expect": []}
+{"id": "hostile-text-17-display", "source": "\"``q'' ?`h !`i\"", "style": "display", "expect": []}
+{"id": "hostile-text-18", "source": "\"α ∈ ≤ ∞ φ\"", "expect": []}
+{"id": "hostile-text-18-display", "source": "\"α ∈ ≤ ∞ φ\"", "style": "display", "expect": []}
+{"id": "hostile-text-19", "source": "\"é ‖ ß ¿\"", "expect": []}
+{"id": "hostile-text-19-display", "source": "\"é ‖ ß ¿\"", "style": "display", "expect": []}
+{"id": "hostile-text-20", "source": "\"\\input{/etc/passwd}\"", "expect": []}
+{"id": "hostile-text-20-display", "source": "\"\\input{/etc/passwd}\"", "style": "display", "expect": []}
+{"id": "hostile-text-21", "source": "\"\\write18{touch x}\"", "expect": []}
+{"id": "hostile-text-21-display", "source": "\"\\write18{touch x}\"", "style": "display", "expect": []}
+{"id": "hostile-text-22", "source": "\"😀\u2028＼∖«þ\"", "expect": []}
+{"id": "hostile-text-22-display", "source": "\"😀\u2028＼∖«þ\"", "style": "display", "expect": []}
+{"id": "hostile-text-23", "source": "x_\"\\end{x}\"", "expect": []}
+{"id": "hostile-text-23-display", "source": "x_\"\\end{x}\"", "style": "display", "expect": []}
+{"id": "hostile-text-24", "source": "a \"}{\" b", "expect": []}
+{"id": "hostile-text-24-display", "source": "a \"}{\" b", "style": "display", "expect": []}
+{"id": "hostile-text-25", "source": "H_r(x, q_r, p^r) = -(\"the\" p_x \"such that\" f(q_r, x; p^r, p_x) = E).", "expect": []}
+{"id": "hostile-text-25-display", "source": "H_r(x, q_r, p^r) = -(\"the\" p_x \"such that\" f(q_r, x; p^r, p_x) = E).", "style": "display", "expect": []}
+{"id": "hostile-text-26", "source": "(t, q, p) = C_a(t, q', p') \"and\" (t, q', p') = C_b(t, q'', p'')", "expect": []}
+{"id": "hostile-text-26-display", "source": "(t, q, p) = C_a(t, q', p') \"and\" (t, q', p') = C_b(t, q'', p'')", "style": "display", "expect": []}
+{"id": "hostile-text-27", "source": "T @ C_\"H\"", "expect": []}
+{"id": "hostile-text-27-display", "source": "T @ C_\"H\"", "style": "display", "expect": []}

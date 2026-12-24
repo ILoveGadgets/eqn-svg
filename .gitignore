@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+__pycache__/
+
+# A maintainer's own cargo settings, such as SICM_CORPUS_REQUIRED (see README.md).
+/.cargo/
+
+# Fuzz seeds and findings can derive from the SICM corpus (CC BY-NC-SA 3.0) and stay
+# untracked; fuzz/target is the fuzz crate's own build.
+/fuzz/corpus/
+/fuzz/artifacts/
+/fuzz/coverage/
+/fuzz/target/
